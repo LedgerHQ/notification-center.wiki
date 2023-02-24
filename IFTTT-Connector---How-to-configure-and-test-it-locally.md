@@ -14,7 +14,7 @@ Now that you created your applet, you will have to store in the Database the web
 
 ## Store the webhook key in the Database
 
-Perfect! Now that you have created your IFTTT applet and you have the webhook key, the setup is almost complete. The last step is to store the webhook key in the Database. To do so, I suggest you use Postman.
+Perfect! Now that you have created your IFTTT applet and you have the webhook key, the setup is almost complete. The last step before sending the notification is to create a user with the webhook key in the Database. To do so, I suggest you use Postman.
 
 ### Postman
 
