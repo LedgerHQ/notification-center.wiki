@@ -1,4 +1,4 @@
-On this page, we will explain how to configure and use the IFTTT connector locally.
+On this page, we will explain how to configure and use the IFTTT connector locally. This is only attended to developers who want to test the integration of the IFTTT service locally. Everything would be abstracted for end users.
 
 Take a look at the [description of the connector](https://github.com/LedgerHQ/notification-center/blob/main/src/connectors/ifttt/README.md) to have more information about it.
 
